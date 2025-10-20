@@ -22,7 +22,7 @@ public class ProgramaPrincipal {
         calcular.numero = numeroInformado;
         System.out.println("O dobro de %d é %d...".formatted(numeroInformado,calcular.calcularDobro()));
         */
-
+        /*
         //Ex3
         Musica cadArtista = new Musica();
         cadArtista.artista = "Michael Jackson";
@@ -43,6 +43,22 @@ public class ProgramaPrincipal {
         }
 
         cadArtista.fichaAvaliacao();
+
+    }
+         */
+
+    Carro cadastroVeiculo = new Carro();
+
+        System.out.println("Informe o Modelo do Carro: ");
+        cadastroVeiculo.modelo = entrada.nextLine();
+        System.out.println("Informe o Ano do Carro: ");
+        cadastroVeiculo.ano = entrada.nextInt();
+        System.out.println("Informe a Cor do Carro:");
+        //Limpando o Buffer
+        entrada.nextLine();
+        cadastroVeiculo.cor = entrada.nextLine();
+        System.out.println("VEICULO CADASTRADO: ");
+        cadastroVeiculo.exibirFichaCarro();
 
     }
 }
